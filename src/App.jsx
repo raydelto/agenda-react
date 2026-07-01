@@ -8,7 +8,6 @@ import { useEffect } from 'react'
 function App() {
   const [contactos, setContactos] = useState([]);
   useEffect(() => {
-    console.log('Componente montado');
     fetch('https://www.raydelto.org/agenda.php')
       .then(response => response.json())
       .then(data => {
